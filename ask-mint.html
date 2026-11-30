@@ -12,206 +12,155 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;600;700&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <link rel="stylesheet" href="assets/css/mint.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<header class="hdr">
-  <div class="hdr-in">
-    <a class="brand" href="index.html" aria-label="Mint — modern accountancy for dentists">
-      <span class="logo-lockup"><span class="logo">M<span class="logo-i">&#x131;<svg class="logo-leaf" viewBox="0 0 26 24" fill="none" aria-hidden="true"><path d="M22.4 1.6C13.3 1.9 6.3 8.2 5.4 16.6c-.2 1.6 1 2.9 2.6 2.7 8.5-.9 14.8-7.9 15.1-17 0-.4-.3-.7-.7-.7Z" fill="currentColor"/><path d="M7.9 18.2C10.9 12.5 15.6 7.8 21.3 4.8" stroke="#FCFCFC" stroke-width="1.5" stroke-linecap="round" opacity=".55"/></svg></span>nt.</span></span>
-    </a>
-
-    <button class="icon-btn menu-btn" type="button" data-menu-toggle aria-expanded="false" aria-controls="site-nav" aria-label="Menu">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-
-    <nav class="nav" id="site-nav" aria-label="Main">
-        <a href="index.html">Home</a>
-        <a href="services.html">Services &amp; Pricing</a>
-        <a href="learning-centre.html">Learning Centre</a>
-        <a href="ask-mint.html" aria-current="page">Ask Mint</a>
-      <a class="btn btn-primary btn-sm nav-cta" href="index.html#checklist">Get the Free Checklist</a>
+<header class="mast">
+  <div class="mast-in">
+    <a class="logo-link" href="index.html" aria-label="Mint — modern accountancy for dentists"><span class="logo ">M<span class="logo-i">&#x131;<svg class="leaf" viewBox="0 0 26 24" fill="none" aria-hidden="true"><path d="M22.4 1.6C13.3 1.9 6.3 8.2 5.4 16.6c-.2 1.6 1 2.9 2.6 2.7 8.5-.9 14.8-7.9 15.1-17 0-.4-.3-.7-.7-.7Z" fill="currentColor"/></svg></span>nt.</span></a>
+    <button class="ghost burger" type="button" data-menu aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="learning-centre.html">Learning Centre</a>
+      <a href="ask-mint.html" aria-current="page">Ask Mint</a>
+      <a class="act act-s" href="index.html#checklist">Get the free checklist</a>
     </nav>
-
-    <div class="hdr-actions">
-      <button class="icon-btn" type="button" data-theme-toggle aria-label="Switch theme">
-        <svg data-icon="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg>
-        <svg data-icon="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" hidden><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.4M12 19.6V22M4.2 4.2l1.7 1.7M18.1 18.1l1.7 1.7M2 12h2.4M19.6 12H22M4.2 19.8l1.7-1.7M18.1 5.9l1.7-1.7"/></svg>
-      </button>
-      <a class="btn btn-primary btn-sm" href="index.html#checklist">Get the Free Checklist</a>
+    <div class="mast-end">
+      <button class="ghost" type="button" data-theme aria-label="Switch theme"><span data-theme-label>Dark</span></button>
+      <a class="act act-s" href="index.html#checklist" data-desk-cta>Free checklist</a>
     </div>
   </div>
 </header>
 
 <main id="main">
 
-<section class="band-tight band-wash">
-  <div class="wrap stack g-md" style="max-width:64ch">
-    <p class="eyebrow">Ask Mint</p>
-    <h1 class="h-xl">One question? Ask Mint.</h1>
-    <p class="lede">Tell us where you are in your dental career, leave your email address and send us one
-      question. If it&rsquo;s something we can answer generally, we&rsquo;ll point you towards a useful
-      explanation or resource. If it needs personalised tax or accountancy advice, we&rsquo;ll recommend the
-      right Mint support option.</p>
+<section class="sheet" style="padding-block:clamp(2.5rem,6vw,4.5rem) clamp(2rem,4vw,3rem)">
+  <h1 class="d2" style="max-width:17ch">One question? Ask Mint.</h1>
+  <hr class="rule rule-2" style="margin-top:clamp(1.6rem,3vw,2.4rem)">
+  <div class="strip">
+    <span>Ask Mint</span>
+    <span>One question per submission</span>
+    <span>Answered by a person</span>
+    <span>Free</span>
   </div>
 </section>
 
-<section class="band band-surface">
-  <div class="wrap split">
+<section class="sheet" style="padding-bottom:var(--band)">
+  <div class="spread spread-wide rv" style="align-items:start">
+    <div class="stack g4">
+      <p class="lede">Tell us where you are in your dental career, leave your email address and send us one
+        question. If it&rsquo;s something we can answer generally, we&rsquo;ll point you towards a useful
+        explanation or resource. If it needs personalised advice, we&rsquo;ll say so and recommend the right
+        Mint support.</p>
 
-    <div class="sheet">
-      <div class="sheet-head">
-        <span class="sheet-title">Your question</span>
-        <span class="sheet-tag">One per submission</span>
-      </div>
-      <div class="sheet-body">
-        <form class="form" data-preview data-result="ask-done" novalidate>
-          <div class="field-row">
-            <div class="field">
-              <label for="a-name">First name</label>
-              <input type="text" id="a-name" name="firstName" autocomplete="given-name" required>
-            </div>
-            <div class="field">
-              <label for="a-email">Email address</label>
-              <input type="email" id="a-email" name="email" autocomplete="email" required>
-            </div>
-          </div>
-
-          <div class="field-row">
-            <div class="field">
-              <label for="a-stage">Current stage</label>
-              <select id="a-stage" name="stage" required>
-                <option value="">Please choose&hellip;</option>
-                <option>Dental student</option>
-                <option>Foundation dentist (FD)</option>
-                <option>New associate</option>
-                <option>Established associate</option>
-                <option>Something else</option>
-              </select>
-            </div>
-            <div class="field">
-              <label for="a-topic">Topic</label>
-              <select id="a-topic" name="topic" required>
-                <option value="">Please choose&hellip;</option>
-                <option>Getting organised</option>
-                <option>Records and receipts</option>
-                <option>Expenses basics</option>
-                <option>Preparing for tax</option>
-                <option>Moving from FD to associate</option>
-                <option>Choosing the right support</option>
-                <option>Whether Mint can help</option>
-                <option>Something else</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="field">
-            <label for="question">Your one question</label>
-            <textarea id="question" name="question" maxlength="600" required
-              placeholder="For example: I&rsquo;m starting my first associate role in August — what should I be keeping from day one?"></textarea>
-            <span class="counter" id="q-count">0 / 600 characters</span>
-            <span class="hint">Please don&rsquo;t include sensitive personal, tax or income details.</span>
-          </div>
-
-          <label class="check">
-            <input type="checkbox" id="a-consent" name="consent" required>
-            <span>I understand Ask Mint gives general guidance only and does not replace personalised tax,
-              accountancy or financial advice. I&rsquo;ve read the <a href="#" data-placeholder>Privacy Policy</a>.</span>
-          </label>
-
-          <label class="check">
-            <input type="checkbox" id="a-marketing" name="marketing">
-            <span>Please also send me occasional useful emails from Mint. (Optional.)</span>
-          </label>
-
-          <button class="btn btn-primary btn-block" type="submit">Send my question</button>
-        </form>
-
-        <div class="form-done" id="ask-done" hidden>
-          <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.6 8.2 15 16 5.6"/></svg>
-          <div class="stack g-xs">
-            <strong>That&rsquo;s how the form will work.</strong>
-            <p class="src">This is a design preview, so nothing has been sent. On the live site this emails
-              Mint straight away, logs the question with its topic and reply status, and routes anything
-              technical or personal to the accountant rather than to a general reply.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="stack g-lg">
-      <div class="stack g-sm">
-        <p class="sub-h">What you can ask about</p>
-        <ul class="ticks">
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.6 8.2 15 16 5.6"/></svg><span>Getting organised</span></li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.6 8.2 15 16 5.6"/></svg><span>Records and receipts</span></li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.6 8.2 15 16 5.6"/></svg><span>Expenses basics</span></li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.6 8.2 15 16 5.6"/></svg><span>Preparing for tax</span></li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.6 8.2 15 16 5.6"/></svg><span>Moving from FD to associate</span></li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.6 8.2 15 16 5.6"/></svg><span>Choosing the right support</span></li>
-          <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.6 8.2 15 16 5.6"/></svg><span>Whether Mint might be able to help</span></li>
+      <div class="stack g1">
+        <span class="label" style="color:var(--ink-55)">What you can ask about</span>
+        <ul class="plain">
+          <li>Getting organised</li><li>Records and receipts</li><li>Expenses basics</li>
+          <li>Preparing for tax</li><li>Moving from FD to associate</li>
+          <li>Choosing the right support</li><li>Whether Mint might be able to help</li>
         </ul>
       </div>
 
-      <div class="stack g-sm">
-        <p class="sub-h">The one-question rule</p>
-        <p class="measure">Please ask one question per submission. It helps us give a clearer answer, and it
-          keeps Ask Mint manageable — which is what keeps it free.</p>
+      <p class="note"><strong>Where this stops.</strong> Ask Mint gives general guidance only. It does not
+        replace personalised tax, accountancy or financial advice. Please don&rsquo;t include sensitive
+        personal, tax or income details in the form.</p>
+    </div>
+
+    <div class="panel">
+      <div class="panel-h">
+        <span class="d4">Your question</span>
+        <span class="label" style="color:var(--ink-55)">One per submission</span>
       </div>
-
-      <p class="notice"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M10 9v4.6M10 6.3v.1"/></svg><span><strong>Where this stops.</strong> Ask Mint provides general guidance
-        only. It does not replace personalised tax, accountancy or financial advice. Please do not include
-        sensitive personal, tax or accountancy details in the form.</span></p>
+      <form class="form" data-preview data-done="done-ask" novalidate>
+        <div class="f2">
+          <div class="f"><label for="a-name">First name</label>
+            <input type="text" id="a-name" name="firstName" autocomplete="given-name" required></div>
+          <div class="f"><label for="a-email">Email address</label>
+            <input type="email" id="a-email" name="email" autocomplete="email" required></div>
+        </div>
+        <div class="f2">
+          <div class="f"><label for="a-stage">Current stage</label>
+            <select id="a-stage" name="stage" required>
+              <option value="">Choose one</option><option>Dental student</option>
+              <option>Foundation dentist</option><option>New associate</option>
+              <option>Established associate</option><option>Something else</option>
+            </select></div>
+          <div class="f"><label for="a-topic">Topic</label>
+            <select id="a-topic" name="topic" required>
+              <option value="">Choose one</option><option>Getting organised</option>
+              <option>Records and receipts</option><option>Expenses basics</option>
+              <option>Preparing for tax</option><option>FD to associate</option>
+              <option>Choosing the right support</option><option>Something else</option>
+            </select></div>
+        </div>
+        <div class="f">
+          <label for="question">Your one question</label>
+          <textarea id="question" name="question" maxlength="600" required
+            placeholder="I start my first associate role in August — what should I be keeping from day one?"></textarea>
+          <span class="count" id="q-count">0 / 600</span>
+        </div>
+        <label class="opt">
+          <input type="checkbox" id="a-consent" required>
+          <span>I understand this is general guidance and not personalised advice, and I&rsquo;ve read the
+            <a href="#" data-todo>Privacy Policy</a>.</span>
+        </label>
+        <label class="opt">
+          <input type="checkbox" id="a-marketing">
+          <span>Also send me occasional useful emails from Mint. Optional.</span>
+        </label>
+        <button class="act" type="submit">Send my question <span class="arrow">&#8594;</span></button>
+      </form>
+      <div class="sent" id="done-ask" hidden>
+        <strong>That&rsquo;s how the form will work.</strong>
+        <p class="src">This is a design preview, so nothing has been sent. On the live site this emails Mint
+          straight away, logs the question with its topic and reply status, and routes anything technical or
+          personal to the accountant rather than to a general reply.</p>
+      </div>
     </div>
   </div>
 </section>
 
-<section class="band band-wash2 rule-top">
-  <div class="wrap stack g-lg">
-    <div class="stack g-md" style="max-width:58ch">
-      <p class="eyebrow">What happens next</p>
-      <h2 class="h-lg">A real person reads it.</h2>
+<section class="on-mint band">
+  <div class="sheet spread rv">
+    <div class="stack g2">
+      <h2 class="d2">What happens next: a real person reads it.</h2>
     </div>
-    <ol class="steps">
-      <li class="step"><span class="step-no">01</span><div><h3>Your question arrives</h3>
+    <div class="ledger">
+      <div class="row"><span class="row-k num">01</span><div class="row-b">
+        <h3 class="d4">Your question arrives</h3>
         <p>It reaches Mint straight away and is logged with its topic, so we can see which questions keep
-          coming up.</p></div></li>
-      <li class="step"><span class="step-no">02</span><div><h3>We check what kind of question it is</h3>
-        <p>General questions get a general answer, or a link to the guide that covers it properly.</p></div></li>
-      <li class="step"><span class="step-no">03</span><div><h3>Anything technical goes to the accountant</h3>
+          coming up.</p></div></div>
+      <div class="row"><span class="row-k num">02</span><div class="row-b">
+        <h3 class="d4">We check what kind of question it is</h3>
+        <p>General questions get a general answer, or a link to the guide that covers it properly.</p></div></div>
+      <div class="row"><span class="row-k num">03</span><div class="row-b">
+        <h3 class="d4">Anything technical goes to the accountant</h3>
         <p>New, technical, personal or situation-specific questions go to a qualified accountant, or we
-          recommend the right Mint support option.</p></div></li>
-      <li class="step"><span class="step-no">04</span><div><h3>Common questions become guides</h3>
-        <p>With personal details removed, a question we hear often becomes a Learning Centre guide so the next
-          person finds the answer straight away.</p></div></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band-tight band-dark">
-  <div class="wrap stack g-md center">
-    <h2 class="h-lg">Less confusion. More confidence.</h2>
-    <p class="lede" style="text-align:center">While you wait, the free checklist covers the five things worth
-      understanding before your first associate role.</p>
-    <div class="cta-row" style="justify-content:center">
-      <a class="btn btn-on-dark" href="index.html#checklist">Get the Free Checklist</a>
+          recommend the right Mint support.</p></div></div>
+      <div class="row"><span class="row-k num">04</span><div class="row-b">
+        <h3 class="d4">Common questions become guides</h3>
+        <p>With personal details removed, a question we hear often becomes a Learning Centre guide so the
+          next person finds it straight away.</p></div></div>
     </div>
   </div>
 </section>
 </main>
 
-<footer class="ft">
-  <div class="wrap">
-    <div class="ft-grid">
-      <div class="ft-brand">
-        <span class="logo-lockup"><span class="logo">M<span class="logo-i">&#x131;<svg class="logo-leaf" viewBox="0 0 26 24" fill="none" aria-hidden="true"><path d="M22.4 1.6C13.3 1.9 6.3 8.2 5.4 16.6c-.2 1.6 1 2.9 2.6 2.7 8.5-.9 14.8-7.9 15.1-17 0-.4-.3-.7-.7-.7Z" fill="currentColor"/><path d="M7.9 18.2C10.9 12.5 15.6 7.8 21.3 4.8" stroke="#FCFCFC" stroke-width="1.5" stroke-linecap="round" opacity=".55"/></svg></span>nt.</span><span class="logo-sub">Modern accountancy for dentists.</span></span>
-        <p class="ft-note">Helping dentists understand the financial side of dentistry — from the first associate role onwards.</p>
+<footer class="colophon">
+  <div class="sheet">
+    <div class="col-grid">
+      <div class="col-brand">
+        <span class="logo ">M<span class="logo-i">&#x131;<svg class="leaf" viewBox="0 0 26 24" fill="none" aria-hidden="true"><path d="M22.4 1.6C13.3 1.9 6.3 8.2 5.4 16.6c-.2 1.6 1 2.9 2.6 2.7 8.5-.9 14.8-7.9 15.1-17 0-.4-.3-.7-.7-.7Z" fill="currentColor"/></svg></span>nt.</span>
+        <p class="read" style="opacity:.78;max-width:34ch">Modern accountancy for dentists. Helping dentists
+          understand the financial side of dentistry — from the first associate role onwards.</p>
       </div>
       <div>
-        <h4>Site</h4>
+        <h4>Pages</h4>
         <ul>
           <li><a href="index.html">Home</a></li>
           <li><a href="services.html">Services &amp; Pricing</a></li>
@@ -223,21 +172,23 @@
         <h4>Contact &amp; legal</h4>
         <ul>
           <li><a href="ask-mint.html">Ask a question</a></li>
-          <li><a href="#" data-placeholder>Contact details</a></li>
-          <li><a href="#" data-placeholder>Privacy Policy</a></li>
-          <li><a href="#" data-placeholder>Terms</a></li>
-          <li><a href="#" data-placeholder>Cookies</a></li>
+          <li><a href="#" data-todo>Contact details</a></li>
+          <li><a href="#" data-todo>Privacy Policy</a></li>
+          <li><a href="#" data-todo>Terms</a></li>
+          <li><a href="#" data-todo>Cookies</a></li>
         </ul>
       </div>
     </div>
-
-    <div class="ft-bottom">
-      <span>&copy; <span id="yr">2026</span> Mint. All rights reserved.</span>
-      <span class="ft-note" style="max-width:62ch">Company registration, registered office and professional/regulatory details to be confirmed before launch. Mint provides general guidance; it is not personal tax, accountancy or financial advice.</span>
+    <div class="col-end">
+      <span>&copy; <span id="yr">2026</span> Mint.<br>All rights reserved.</span>
+      <span>Company registration, registered office and professional / regulatory details to be confirmed
+        before launch. Mint provides general guidance; it is not personal tax, accountancy or financial advice.</span>
     </div>
   </div>
 </footer>
 
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
 <script src="assets/js/mint.js"></script>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 </body>
