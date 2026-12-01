@@ -2,8 +2,8 @@
 
 Marketing site for **Mint**, modern accountancy for dentists.
 
-Static HTML, CSS and vanilla JavaScript. No build step and no package install —
-open `index.html` in a browser and it works.
+Static HTML, CSS and vanilla JavaScript. No build step and no package install.
+Serve the folder and it works.
 
 ## Pages
 
@@ -11,102 +11,70 @@ open `index.html` in a browser and it works.
 |---|---|
 | `index.html` | Home |
 | `services.html` | Services & Pricing |
-| `learning-centre.html` | Learning Centre |
+| `learning-centre.html` | Learning Centre (index of guides) |
+| `guide-expenses.html` | Guide: what expenses can new dentists claim? |
+| `guide-monthly-routine.html` | Guide: the simple monthly finance routine |
 | `ask-mint.html` | Ask Mint |
-
-Contact, Privacy, Terms and Cookies sit in the footer, as the copy document asks.
+| `404.html` | Not found |
 
 ## The design
 
-**Direction: _a statement you can finally read._**
+**Idea: Mint marks up your money the way a good accountant marks up a payslip.**
 
-The site is set like a well-typeset financial document — ruled lines, numbered
-rows, tabular figures, wide margins — but in mint and ivory rather than
-corporate navy, so it reads as plain-spoken rather than official. That comes
-straight from the brief: bright, text-led, not a traditional accountant and not
-a dental practice.
+The home page opens on a printed pay advice that Mint annotates in pen: the
+total circled, the unknowns ringed and bracketed. A ruled ledger then sets out
+what dental school doesn't teach, each row ticked off. Next comes the survey, with
+one dot per person. In a pinned scene, the month's lines tear off the slip and
+drop into three pockets. Below it, a payday plan does the arithmetic on the
+visitor's own figures and checks the sum in the margin.
 
-**Structure.** The first screen is type only: the sentence *is* the image. There
-is no hero illustration and no left/right split, because Mint's whole promise is
-that the words are finally plain. Below it, content is laid out as ledger rows
-separated by hairlines rather than as grids of cards — grouping is done with
-space first and lines only where a statement would rule one. Sections pause by
-flipping ground and type at a hard edge: paper, then ink, then mint.
+`DESIGN.md` has the system: type, colour, motion and research. `REVISIONS.md`
+logs every round of work, including eight blind-critic scores and what each one
+changed.
 
-**Type.** Quicksand — the logotype face — for display, pushed large; IBM Plex
-Sans for reading and IBM Plex Mono for labels and figures. The contrast is the
-argument: friendly front, rigorous underneath.
+- **Type:** Mona Sans (display), Atkinson Hyperlegible Next (text), Martian
+  Mono (printed figures), Gochi Hand (the pen), Quicksand (logotype only).
+- **Colour:** a pale sage desk, white paper, navy for weight, and mint for the
+  signature moments.
+- **Paper:** a texture made from "Grey Paper Texture" by Claudio Divizia
+  (Motion Array, client licence).
+- **Motion:** GSAP (ScrollTrigger, SplitText, DrawSVG) and Lenis, all vendored
+  in `assets/vendor/`. Under `prefers-reduced-motion` the pin, the tear and the
+  pen animation are off, and every word is readable at rest.
 
-**Colour.** Two colours and a ground. Everything else (muted text, rules,
-fields) is derived from those by mixing, so no fourth hue ever enters.
+## Editing pages
 
-| Token | Light | Use |
-|---|---|---|
-| `--mint` | `#46B79E` | Logotype green, primary actions, the mint ground |
-| `--mint-ink` | `#24705F` | Mint as text on paper (5.5:1) |
-| `--ink` | `#0E1F2A` | Type, and the inverted ground |
-| `--paper` | `#F6F8F7` | The ground |
+`index.html` is written by hand. The other pages are generated from its head,
+header and footer by the scripts in `_build/`, so a header or footer change only
+needs making once:
 
-**No photography and no icon set.** Every mark on the page is type, a rule, or
-the brand leaf. Arrows are typographic. This is deliberate — the brief rules out
-clinical imagery, founder photos and generic finance stock, and a borrowed icon
-library is the fastest way to make a site look like every other site.
-
-**Motion.** Only `transform` and `opacity`, custom ease-out curves, UI under
-300ms, nothing animating from `scale(0)`, hover gated to real pointers, and a
-press state on every action. Blocks arrive once and stay put. One scroll-driven
-sequence — a month's payment dividing — because the protagonist of the story
-should be the thing the product actually handles. `prefers-reduced-motion` drops
-movement and the pin, and leaves every word readable at rest.
-
-Light and dark themes both ship; the toggle is in the header and is remembered
-per browser. The mint ground keeps dark type in both themes, because the ground
-itself never darkens.
-
-## Checks run
-
-- Rendered at 1440, 1280 and 390 in light and dark: no console errors, no
-  horizontal overflow.
-- Scroll sequence verified forwards, in reverse, and on reload mid-sequence.
-- `npx impeccable detect` against the running server: clean on all four pages
-  except one deliberate flag — `oversized-h1` on the home page, which is the
-  full-bleed headline the whole direction rests on.
-- Text contrast computed rather than eyeballed; muted tones clear WCAG AA.
+```
+python3 _build/build_pages.py _build/page_services.py
+python3 _build/build_pages.py _build/page_ask.py
+python3 _build/build_pages.py _build/page_lc.py     # Learning Centre and both guides
+python3 _build/build_pages.py _build/page_404.py
+```
 
 ## Before this goes live
 
-Deliberate placeholders, not omissions:
+These are deliberate placeholders, not omissions:
 
-- **Pricing** — `services.html` carries a marked placeholder. Needs confirmed
-  prices, inclusions, monthly vs annual, VAT treatment, how Xero and other
-  software costs are handled, and any setup fee.
-- **Legal and trust details** — the footer needs the registered company name,
-  registered office, professional/regulatory details and ICAEW wording.
-- **Privacy, Terms, Cookies, Contact** — footer links are marked `data-todo`
-  and do nothing until those pages exist.
-- **The two Learning Centre guides** carry a visible `Draft · pending review`
-  badge. They contain tax guidance and need accountant sign-off before
-  publication. Remove the `<span class="pending">` from each `<summary>` once
-  reviewed.
+- **Pricing:** `services.html` marks every stage price "To confirm".
+- **Legal and trust details:** the footer needs the registered company name,
+  registered office, professional and regulatory details, and ICAEW wording.
+- **Privacy, Terms, Cookies, Contact:** these pages don't exist yet, and the
+  footer says so.
+- **The two guides** carry a visible "Draft · pending review" badge. They contain
+  tax guidance and need accountant sign-off before publication.
+- **Canonical and Open Graph URLs** point at the current Vercel address. Update
+  them, and `sitemap.xml`, once the domain is confirmed.
 
 ## Forms
 
-Both forms validate and then show a panel explaining what the live site would
-do. Nothing is sent — there is no backend yet, and the panel says so rather than
-pretending a message went anywhere.
-
-To wire them up, replace the `data-preview` submit handler in
-`assets/js/mint.js` with a POST to your handler. The launch flow from the
-content plan is:
-
-1. Form submission
-2. Gmail notification to Mint
-3. Row appended to the Google Sheet (date, name, email, stage, source, topic,
-   question, consent, reply status, needs review, content idea, notes)
-4. Mailchimp contact **only** where the marketing opt-in was ticked
-
-The fields already match that sheet. Ask Mint enforces one question per
-submission with a 600-character limit.
+The checklist and Ask Mint forms validate and then say plainly that nothing has
+been sent. There is no backend yet. Ask Mint enforces one question per
+submission (600 characters) and warns against sensitive details. The payday
+plan is arithmetic only: it uses the visitor's figures and never suggests one.
 
 ## Local preview
 
@@ -118,8 +86,6 @@ Then open <http://localhost:8000>.
 
 ## Hosting
 
-`.nojekyll` is present so GitHub Pages serves `assets/` as-is. Enable Pages on
-`main`, root folder.
-
-GSAP 3.12.5 is vendored into `assets/vendor/` rather than loaded from a CDN, so
-the site has no third-party runtime dependency and keeps working offline.
+`.nojekyll` is present, so GitHub Pages serves `assets/` and `_build/` as-is.
+Enable Pages on `main`, root folder. Vercel deploys the root folder with no
+configuration.
